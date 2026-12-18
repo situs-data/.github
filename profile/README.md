@@ -9,7 +9,11 @@
 
 A **Situs Data** (*situs*, do latim *lugar/posição*) transforma dados públicos territoriais em **analytics espacial reprodutível** e **modelagem preditiva**. Nosso foco é apoiar gestores públicos, urbanistas, pesquisadores e o mercado imobiliário/corporativo com transparência estatística, linhagem de dados e rigor metodológico.
 
-O projeto nasce da participação na imersão presencial do programa **SCTEC** no polo de inovação de Florianópolis (Sapiens Parque e ACATE), conforme noticiado pelo [De Olho na Ilha](https://www.deolhonailha.com.br/florianopolis/noticias/sctec-15-talentos-imersao-presencial-polo-inovacao-florianopolis-sapiens-acate/).
+---
+
+### Origem do Projeto
+
+O projeto nasce da participação do fundador — selecionado entre os **15 talentos de Santa Catarina** — na imersão presencial do programa **SCTEC** no polo de inovação de Florianópolis (**Sapiens Parque, FIESC e ACATE**), conforme noticiado pelo [De Olho na Ilha](https://www.deolhonailha.com.br/florianopolis/noticias/sctec-15-talentos-imersao-presencial-polo-inovacao-florianopolis-sapiens-acate/). A programação contou com a participação de lideranças do ecossistema, incluindo o secretário de Estado da Ciência, Tecnologia e Inovação, **Fábio Wagner Pinto**, e o cofundador e conselheiro da Softplan e vice-presidente de Talentos da ACATE, **Moacir Marafon**.
 
 ---
 
